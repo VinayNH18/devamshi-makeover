@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Location | Devanshi Makeover, Baladiya</title>
+  <meta name="description" content="Contact Devanshi Makeover in Baladiya, Bhuj-Kutch. Call or WhatsApp +91 79906 10185, view business hours, and see our interactive map near Baldeswar Mahadev.">
+  <link rel="canonical" href="https://devanshimakeover.com/contact.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-bar-items">
+        <span><strong>Address:</strong> Near Baldeswar Mahadev, Baladiya, Bhuj-Kutch</span>
+        <span><strong>Call / WhatsApp:</strong> <a href="tel:+917990610185">+91 79906 10185</a></span>
+        <span><strong>Instagram:</strong> <a href="https://www.instagram.com/devanshi_makeover/" target="_blank" rel="noopener noreferrer">@devanshi_makeover</a></span>
+      </div>
+      <div>
+        <span>Tue to Sun: 10:00 AM - 7:30 PM (Monday Closed)</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-mark">
+        <img src="images/LOGO.jpeg" alt="Devanshi Makeover Logo" class="brand-logo-img" width="50" height="50">
+        <div class="brand-text">
+          <span class="brand-name">Devanshi Makeover</span>
+          <span class="brand-sub">Beauty Parlour &amp; Nail Studio</span>
+        </div>
+      </a>
+
+      <nav class="primary-nav" id="primaryNav" aria-label="Main Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#book-appointment" class="btn btn-gold btn-sm">Book Appointment</a>
+        <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-expanded="false" aria-controls="primaryNav">Menu</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Visit &amp; Book</span>
+        <h1 class="page-hero-title">Contact Devanshi Makeover</h1>
+        <p class="section-lead">
+          Reach us by phone or WhatsApp at <a href="tel:+917990610185" style="text-decoration: underline;">+91 79906 10185</a>, or visit us near Baldeswar Mahadev, Baladiya, Bhuj-Kutch.
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="book-appointment">
+      <div class="container">
+        <div class="booking-grid">
+          <aside class="summary-card">
+            <h2 class="summary-title">Selected Services</h2>
+            <p class="summary-sub">Items selected from our Services menu appear here.</p>
+
+            <div class="selected-list-box" id="receiptItems">
+              <p class="empty-selection-msg">No services selected yet. Visit the <a href="services.html" style="text-decoration: underline;">Services menu</a> or type your requested services in the form.</p>
+            </div>
+
+            <div class="summary-totals">
+              <div class="total-row final">
+                <span>Selected Services</span>
+                <span id="receiptCount">0 services</span>
+              </div>
+            </div>
+
+            <button type="button" class="btn btn-outline btn-sm btn-block" id="clearEstimateBtn">Clear Selected Services</button>
+
+            <div class="contact-details-box">
+              <div><strong>Address:</strong> Near Baldeswar Mahadev, Baladiya, Bhuj-Kutch</div>
+              <div><strong>Plus Code:</strong> 4J27+9Q5, Baladia, Gujarat</div>
+              <div><strong>Phone / WhatsApp:</strong> <a href="tel:+917990610185" style="text-decoration: underline;">+91 79906 10185</a></div>
+              <div><strong>Instagram:</strong> <a href="https://www.instagram.com/devanshi_makeover/" target="_blank" rel="noopener noreferrer" style="text-decoration: underline;">@devanshi_makeover</a></div>
+              <div><strong>Hours:</strong> Tuesday to Sunday, 10:00 AM - 7:30 PM (Monday Closed)</div>
+            </div>
+          </aside>
+
+          <div class="form-card">
+            <h2 class="summary-title" style="margin-bottom: 0.5rem;">Appointment Enquiry</h2>
+            <p class="summary-sub">Fill in your preferred date and time to prepare a WhatsApp booking message.</p>
+
+            <form id="appointmentForm" novalidate>
+              <div class="form-grid">
+                <div class="form-group">
+                  <label for="clientName" class="form-label">Full Name *</label>
+                  <input type="text" id="clientName" class="form-input" required placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                  <label for="clientPhone" class="form-label">Phone / WhatsApp Number *</label>
+                  <input type="tel" id="clientPhone" class="form-input" required placeholder="e.g. 98765 43210">
+                </div>
+
+                <div class="form-group">
+                  <label for="appointmentDate" class="form-label">Preferred Date *</label>
+                  <input type="date" id="appointmentDate" class="form-input" required>
+                </div>
+
+                <div class="form-group">
+                  <label for="timeSlot" class="form-label">Preferred Time *</label>
+                  <select id="timeSlot" class="form-select" required>
+                    <option value="">Choose a time slot</option>
+                    <option value="Morning (10:00 AM - 1:00 PM)">Morning (10:00 AM - 1:00 PM)</option>
+                    <option value="Afternoon (1:00 PM - 4:00 PM)">Afternoon (1:00 PM - 4:00 PM)</option>
+                    <option value="Evening (4:00 PM - 7:30 PM)">Evening (4:00 PM - 7:30 PM)</option>
+                  </select>
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="bookingServices" class="form-label">Requested Services *</label>
+                  <input type="text" id="bookingServices" class="form-input" required placeholder="e.g. Gold Facial, Hand Wax, Normal Gel Polish">
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="skinNotes" class="form-label">Skin Sensitivity or Questions (Optional)</label>
+                  <input type="text" id="skinNotes" class="form-input" placeholder="Ask about pricing, availability, or mention skin sensitivity">
+                </div>
+
+                <div class="form-group full-width" style="font-size: 0.85rem;">
+                  <label style="display: flex; align-items: center; gap: 0.55rem; cursor: pointer;">
+                    <input type="checkbox" id="bookingConsent" required>
+                    <span>I agree to the <a href="terms.html" style="text-decoration: underline;">Terms and Conditions</a> and <a href="privacy.html" style="text-decoration: underline;">Privacy Policy</a>.</span>
+                  </label>
+                </div>
+
+                <div class="form-group full-width">
+                  <p class="form-error" id="formErrorMsg" role="alert"></p>
+                  <button type="submit" class="btn btn-primary btn-block">Enquire on WhatsApp</button>
+                </div>
+              </div>
+            </form>
+
+            <div class="booking-result-box" id="bookingConfirmation" role="status" aria-live="polite">
+              <h3 style="font-size: 1.25rem; margin-bottom: 0.25rem;">Appointment Request Ready</h3>
+              <p style="font-size: 0.88rem; color: var(--ink-muted);">Your slot is not confirmed until you send this message on WhatsApp and receive confirmation from the parlour.</p>
+              <pre class="booking-result-text" id="confirmationSummary"></pre>
+              <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+                <a href="https://wa.me/917990610185" target="_blank" rel="noopener noreferrer" class="btn btn-gold btn-sm" id="whatsappSummaryBtn">Send on WhatsApp (+91 79906 10185)</a>
+                <button type="button" class="btn btn-outline btn-sm" id="copySummaryBtn">Copy Text</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive OpenStreetMap + Directions -->
+    <section class="section section-surface" id="location-map">
+      <div class="container">
+        <div class="section-header-split">
+          <div>
+            <span class="eyebrow">Directions</span>
+            <h2 class="section-heading">Find Us in Baladiya, Bhuj-Kutch</h2>
+            <p class="section-lead">
+              Near Baldeswar Mahadev, Baladiya, Bhuj-Kutch (Plus Code: 4J27+9Q5).
+            </p>
+          </div>
+        </div>
+
+        <div class="map-wrapper">
+          <div id="salonMap" class="salon-map" aria-label="Interactive map of Devanshi Makeover in Baladia, Gujarat"></div>
+          <div class="map-actions">
+            <span style="font-size: 0.86rem; color: var(--ink-muted);">
+              Coordinates verified from Plus Code 4J27+9Q5 (23.100888, 69.614484) via OpenStreetMap.
+            </span>
+            <div style="display: flex; gap: 0.75rem; flex-wrap: wrap;">
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=23.100888,69.614484" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Open Directions in Google Maps</a>
+              <a href="https://www.google.com/maps/@?api=1&amp;map_action=pano&amp;viewpoint=23.100888,69.614484" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">View Street View on Google Maps</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="brand-mark" style="margin-bottom: 1rem;">
+            <img src="images/LOGO.jpeg" alt="Devanshi Makeover Logo" class="brand-logo-img" width="50" height="50">
+            <div class="brand-text">
+              <span class="brand-name" style="color: #FFFFFF;">Devanshi Makeover</span>
+              <span class="brand-sub" style="color: #EED9D4;">Beauty Parlour &amp; Nail Studio</span>
+            </div>
+          </div>
+          <p style="font-size: 0.9rem; max-width: 36ch;">
+            Beauty parlour and nail studio near Baldeswar Mahadev, Baladiya, Bhuj-Kutch.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Contact &amp; Address</h4>
+          <ul class="footer-links">
+            <li>Near Baldeswar Mahadev, Baladiya, Bhuj-Kutch</li>
+            <li><a href="tel:+917990610185">Phone: +91 79906 10185</a></li>
+            <li><a href="https://wa.me/917990610185" target="_blank" rel="noopener noreferrer">WhatsApp Appointment</a></li>
+            <li><a href="https://www.instagram.com/devanshi_makeover/" target="_blank" rel="noopener noreferrer">Instagram: @devanshi_makeover</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Business Hours</h4>
+          <ul class="footer-links">
+            <li>Tuesday to Sunday: 10:00 AM - 7:30 PM</li>
+            <li>Monday: Closed</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 Devanshi Makeover. All rights reserved.</div>
+        <div class="footer-legal-links">
+          <a href="privacy.html">Privacy Policy</a>
+          <a href="terms.html">Terms and Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="script.js"></script>
+</body>
+</html>
