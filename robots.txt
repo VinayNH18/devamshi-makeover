@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://devanshimakeover.com/sitemap.xml
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://devanshi-makeover.vercel.app/sitemap.xml
