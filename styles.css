@@ -1307,4 +1307,89 @@ h1, h2, h3, h4 {
   .footer-grid {
     grid-template-columns: 1fr;
   }
+
+  .btn,
+  .filter-tab,
+  .select-service-btn,
+  .mobile-menu-btn {
+    min-height: 44px;
+  }
+
+  .nav-link {
+    width: 100%;
+    padding-block: 0.65rem;
+  }
+
+  .catalogue-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .catalogue-item .select-service-btn {
+    width: 100%;
+  }
+
+  .salon-map {
+    height: 300px;
+  }
+}
+
+@media (max-width: 430px) {
+  .top-bar {
+    font-size: 0.74rem;
+    padding-block: 0.45rem;
+  }
+
+  .top-bar-items {
+    gap: 0.35rem 1rem;
+  }
+
+  .hero-visual {
+    gap: 0.75rem;
+  }
+
+  .hero-cta-group .btn {
+    width: 100%;
+  }
+}
+
+/* ==========================================================================
+   Floating WhatsApp Booking CTA
+   ========================================================================== */
+
+.floating-whatsapp {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 950;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.75rem 1.15rem;
+  background-color: var(--ink-primary);
+  color: #FFFFFF;
+  border: 1px solid var(--accent-gold);
+  border-radius: var(--radius-sharp);
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  box-shadow: 0 4px 14px rgba(42, 23, 14, 0.18);
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.floating-whatsapp:hover {
+  background-color: var(--accent-gold-dark);
+  border-color: var(--accent-gold-dark);
+  color: #FFFFFF;
+}
+
+@media (max-width: 430px) {
+  .floating-whatsapp {
+    right: 0.9rem;
+    bottom: 0.9rem;
+    padding: 0.7rem 1rem;
+    font-size: 0.74rem;
+  }
 }
